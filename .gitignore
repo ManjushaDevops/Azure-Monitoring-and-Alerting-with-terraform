@@ -1,0 +1,7 @@
+.terraform/
+*/*/.terraform/
+*/*/.terraform.*
+.tfstate
+*.tfstate.*
+crash.log
+terraform.tfstate
